@@ -1,0 +1,21 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+.pytest_cache/
+build/
+dist/
+*.spec
+
+# Private / local-only
+config.ini
+error.txt
+Data/
+output/
+
+# Scratch
+test.py
+
+# macOS
+.DS_Store
